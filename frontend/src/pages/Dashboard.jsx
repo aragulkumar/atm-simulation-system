@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { getBalance } from "../services/api";
-import { auth } from "/firebase/firebaseConfig.js";
+import { auth } from "../firebase/firebaseConfig";
 import { signOut } from "firebase/auth";
 import { useNavigate, Link } from "react-router-dom";
 
